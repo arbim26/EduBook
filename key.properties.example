@@ -1,0 +1,6 @@
+# Salin menjadi key.properties (di root proyek), lalu isi.
+# Path storeFile relatif terhadap root proyek.
+storeFile=edubook-release.jks
+storePassword=GANTI_PASSWORD
+keyAlias=edubook
+keyPassword=GANTI_PASSWORD

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="100dp"
+    android:viewportWidth="72"
+    android:viewportHeight="100">
+    <!-- Background -->
+    <path
+        android:fillColor="#E8EAED"
+        android:pathData="M4,0 L68,0 Q72,0 72,4 L72,96 Q72,100 68,100 L4,100 Q0,100 0,96 L0,4 Q0,0 4,0 Z" />
+    <!-- Spine line -->
+    <path
+        android:fillColor="#BDC1C6"
+        android:pathData="M10,0 L10,100" />
+    <!-- Book icon shape -->
+    <path
+        android:fillColor="#9AA0A6"
+        android:pathData="M28,30 L58,30 Q60,30 60,32 L60,72 Q60,74 58,74 L28,74 Q26,74 26,72 L26,32 Q26,30 28,30 Z" />
+    <path
+        android:fillColor="#BDC1C6"
+        android:pathData="M32,38 L54,38 L54,41 L32,41 Z M32,46 L54,46 L54,49 L32,49 Z M32,54 L46,54 L46,57 L32,57 Z" />
+</vector>

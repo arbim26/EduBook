@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+
+# Kredensial rilis: WAJIB, jangan di-commit
+key.properties
+*.jks
+*.keystore

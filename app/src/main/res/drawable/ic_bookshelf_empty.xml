@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Shelf board -->
+    <path
+        android:fillColor="#D7CCC8"
+        android:pathData="M10,80 L110,80 L110,88 L10,88 Z" />
+    <!-- Left book placeholder -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M20,46 L38,46 Q40,46 40,48 L40,80 L18,80 L18,48 Q18,46 20,46 Z" />
+    <!-- Middle book placeholder -->
+    <path
+        android:fillColor="#EEEEEE"
+        android:pathData="M46,36 L64,36 Q66,36 66,38 L66,80 L44,80 L44,38 Q44,36 46,36 Z" />
+    <!-- Right book placeholder -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M72,52 L88,52 Q90,52 90,54 L90,80 L70,80 L70,54 Q70,52 72,52 Z" />
+    <!-- Plus icon indicating "add" -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M97,56 L101,56 L101,66 L111,66 L111,70 L101,70 L101,80 L97,80 L97,70 L87,70 L87,66 L97,66 Z" />
+    <!-- Dashed lines inside placeholders -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M22,56 L36,56 L36,59 L22,59 Z M22,62 L36,62 L36,65 L22,65 Z" />
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M48,46 L62,46 L62,49 L48,49 Z M48,53 L62,53 L62,56 L48,56 Z M48,60 L56,60 L56,63 L48,63 Z" />
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M74,61 L86,61 L86,64 L74,64 Z M74,68 L86,68 L86,71 L74,71 Z" />
+</vector>

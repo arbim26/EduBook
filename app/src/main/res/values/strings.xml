@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EduBook</string>
+    <string name="tab_explore">Eksplorasi</string>
+    <string name="tab_saved">Daftar Belajar</string>
+
+    <!-- Search -->
+    <string name="search_hint">Cari buku (judul, penulis, topik…)</string>
+    <string name="btn_retry">Coba Lagi</string>
+
+    <!-- Book item -->
+    <string name="year_unknown">Tahun tidak diketahui</string>
+    <string name="cover_description">Sampul buku</string>
+    <string name="save_to_list">Simpan ke Daftar Belajar</string>
+    <string name="already_saved">Tersimpan ✓</string>
+
+    <!-- Snackbar -->
+    <string name="snack_saved_success">\"%s\" berhasil disimpan ke daftar belajar!</string>
+    <string name="snack_already_saved">\"%s\" sudah ada di daftar belajar.</string>
+
+    <!-- Empty / Error states -->
+    <string name="empty_search_result">Tidak ada hasil untuk \"%s\".\nCoba gunakan kata kunci lain.</string>
+    <string name="empty_saved_title">Daftar Belajar Kosong</string>
+    <string name="empty_saved_subtitle">Simpan buku dari tab Eksplorasi\nuntuk memulai perjalanan belajarmu!</string>
+
+    <!-- Saved books -->
+    <plurals name="saved_books_count">
+        <item quantity="one">%d buku tersimpan</item>
+        <item quantity="other">%d buku tersimpan</item>
+    </plurals>
+
+    <!-- Edit dialog -->
+    <string name="dialog_edit_title">Edit Catatan &amp; Status</string>
+    <string name="dialog_save">Simpan</string>
+    <string name="dialog_cancel">Batal</string>
+    <string name="label_reading_status">Status Bacaan</string>
+    <string name="status_unread">Belum Dibaca</string>
+    <string name="status_reading">Sedang Dibaca</string>
+    <string name="status_done">Selesai</string>
+    <string name="label_personal_notes">Catatan Rangkuman Pribadi</string>
+    <string name="notes_hint">Tulis ringkasan, poin penting, atau refleksi kamu…</string>
+
+    <!-- Delete dialog -->
+    <string name="dialog_delete_title">Hapus Buku</string>
+    <string name="dialog_delete_message">Hapus \"%s\" dari daftar belajar? Catatan kamu juga akan terhapus.</string>
+    <string name="dialog_delete_confirm">Hapus</string>
+
+    <!-- Buttons -->
+    <string name="btn_edit_notes">Edit Catatan</string>
+    <string name="btn_delete">Hapus</string>
+</resources>

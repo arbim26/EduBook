@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors (Material 3 seed: deep blue-indigo) -->
+    <color name="md_theme_light_primary">#1A56DB</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#D6E4FF</color>
+    <color name="md_theme_light_onPrimaryContainer">#001849</color>
+    <color name="md_theme_light_secondary">#5A5F72</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#DEE3F8</color>
+    <color name="md_theme_light_onSecondaryContainer">#171C2C</color>
+    <color name="md_theme_light_background">#FAFAFA</color>
+    <color name="md_theme_light_onBackground">#1A1C22</color>
+    <color name="md_theme_light_surface">#F8F9FF</color>
+    <color name="md_theme_light_onSurface">#1A1C22</color>
+    <color name="md_theme_light_surfaceVariant">#E1E2EC</color>
+    <color name="md_theme_light_onSurfaceVariant">#44474F</color>
+    <color name="md_theme_light_outline">#74777F</color>
+
+    <!-- Reading Status Colors -->
+    <color name="status_unread_bg">#FFF3CD</color>
+    <color name="status_unread_text">#856404</color>
+    <color name="status_reading_bg">#CFE2FF</color>
+    <color name="status_reading_text">#084298</color>
+    <color name="status_done_bg">#D1E7DD</color>
+    <color name="status_done_text">#0A3622</color>
+
+    <!-- Error -->
+    <color name="error_color">#B3261E</color>
+
+    <!-- Tab -->
+    <color name="tab_text_unselected">#B3FFFFFF</color>
+</resources>
